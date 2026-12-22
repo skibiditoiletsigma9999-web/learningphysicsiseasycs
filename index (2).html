@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>האפליקציות שלי</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: linear-gradient(135deg, #0f172a, #1e1b4b, #312e81);
+      color: white;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 48px 20px;
+      box-sizing: border-box;
+    }
+
+    h1 {
+      font-size: 1.7rem;
+      margin: 0 0 8px 0;
+      font-weight: 700;
+    }
+
+    p.subtitle {
+      color: #c7d2fe;
+      margin: 0 0 36px 0;
+      font-size: 0.95rem;
+    }
+
+    .app-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      max-width: 360px;
+      width: 100%;
+    }
+
+    .app-item {
+      text-decoration: none;
+      color: white;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      transition: transform 0.2s ease;
+    }
+
+    .app-item:hover {
+      transform: scale(1.08);
+    }
+
+    .app-item:active {
+      transform: scale(0.96);
+    }
+
+    .app-icon {
+      width: 74px;
+      height: 74px;
+      border-radius: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2.2rem;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+    }
+
+    .app-name {
+      font-size: 0.85rem;
+      font-weight: 500;
+      text-align: center;
+    }
+
+    .physics   { background: linear-gradient(135deg, #6366f1, #8b5cf6); }
+    .computers { background: linear-gradient(135deg, #0ea5e9, #2563eb); }
+    .math      { background: linear-gradient(135deg, #10b981, #059669); }
+    .english   { background: linear-gradient(135deg, #f59e0b, #d97706); }
+    .games     { background: linear-gradient(135deg, #ec4899, #db2777); }
+    .notes     { background: linear-gradient(135deg, #64748b, #475569); }
+  </style>
+</head>
+<body>
+
+  <h1>האפליקציות שלי</h1>
+  <p class="subtitle">בחרו אפליקציה כדי להתחיל</p>
+
+  <div class="app-grid">
+    <a href="physics.html" class="app-item">
+      <div class="app-icon physics">⚛️</div>
+      <span class="app-name">פיזיקה</span>
+    </a>
+
+    <a href="computers.html" class="app-item">
+      <div class="app-icon computers">💻</div>
+      <span class="app-name">מחשבים</span>
+    </a>
+
+    <a href="#" class="app-item">
+      <div class="app-icon math">📐</div>
+      <span class="app-name">מתמטיקה</span>
+    </a>
+
+    <a href="#" class="app-item">
+      <div class="app-icon english">🔤</div>
+      <span class="app-name">אנגלית</span>
+    </a>
+
+    <a href="#" class="app-item">
+      <div class="app-icon games">🎮</div>
+      <span class="app-name">משחקים</span>
+    </a>
+
+    <a href="#" class="app-item">
+      <div class="app-icon notes">📝</div>
+      <span class="app-name">סיכומים</span>
+    </a>
+  </div>
+
+</body>
+</html>
